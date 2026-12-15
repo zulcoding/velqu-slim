@@ -1,0 +1,8 @@
+{
+  "name": "velqu-slim",
+  "private": true,
+  "version": "0.1.0-beta.2",
+  "description": "Slim Velqu subset for AI Studio experimentation (master 2b4a8f41)",
+  "type": "module",
+  "workspaces": ["packages/*", "examples/proof"]
+}
